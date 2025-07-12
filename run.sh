@@ -12,10 +12,10 @@ module load Miniconda3/4.9.2
 eval "$(conda shell.bash hook)"
 
 # Activate enviroment
-conda activate /net/tscratch/people/plgzwaszczuk/brax_env
+conda activate /net/tscratch/people/{plguser}/brax_env
 
 # Navigate to project directory
-cd /net/tscratch/people/plgzwaszczuk/BraxRL
+cd /net/tscratch/people/{plguser}/BraxRL
 
 # Run training
 # ['ant', 'halfcheetah', 'hopper', 'humanoid', 'humanoidstandup', 'inverted_pendulum', 'inverted_double_pendulum', 'pusher', 'reacher', 'walker2d']
